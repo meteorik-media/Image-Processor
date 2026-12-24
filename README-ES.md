@@ -1,5 +1,7 @@
 # Image Processor v1.3.3
 
+> **📦 Este proyecto se mudó.** Ahora es la pestaña Imagen de [MeteoriK Media Processor](https://github.com/meteorik-media/meteorik-media-processor). Este repositorio está archivado y ya no se actualiza.
+
 🌐 [English version](README.md) | Español | 📝 [Changelog](CHANGELOG-ES.md)
 
 > Anteriormente desarrollado bajo el codename interno "v7", y anteriormente lanzado y conocido como **Palette Matcher** (v1.0) — renombrado a Image Processor a partir de v1.1, ahora que cubre más que solo matching de paletas. Esa historia no se borra, solo dejó de ser toda la historia. Mirá el [changelog](CHANGELOG-ES.md) para ver qué cambió.
